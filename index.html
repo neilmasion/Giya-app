@@ -691,6 +691,7 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
+      gap: 4px;
       margin-bottom: 8px;
     }
 
@@ -698,14 +699,18 @@
       display: flex;
       align-items: center;
       gap: 3px;
-      font-size: 8.3px;
+      font-size: 7.4px;
       font-weight: 700;
       color: #e55422;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
 
     .g-float-status span.muted {
       color: #6e7582;
       font-weight: 500;
+      white-space: nowrap;
     }
 
     .g-refresh-pill {
@@ -716,9 +721,11 @@
       border: 1px solid #e8e8ec;
       border-radius: 7px;
       padding: 2px 5px;
-      font-size: 7.2px;
+      font-size: 6.8px;
       color: #6e7582;
       font-weight: 500;
+      white-space: nowrap;
+      flex-shrink: 0;
     }
 
     .g-float-name-row {
@@ -1614,9 +1621,15 @@
             <span class="detail-label">Channel</span>
             <span class="detail-value">preview</span>
           </div>
-          <div class="detail-row">
-            <span class="detail-label">Developer</span>
-            <span class="detail-value">Neil Masion</span>
+          <div class="detail-row" style="align-items:flex-start;">
+            <span class="detail-label">Developers</span>
+            <span class="detail-value" style="line-height:1.55;">
+              Mosqueda, Rostom Jade P.<br />
+              Bautista, Kevin Clide R.<br />
+              Masion, Neil Francis T.<br />
+              Cui, Chrisalven B.<br />
+              Punto, Nicole G.
+            </span>
           </div>
         </div>
 
